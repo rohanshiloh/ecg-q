@@ -1,5 +1,7 @@
 # ecg-q
 
+**[Read the write-up &rarr;](https://rohanshiloh.github.io/ecg-q/)**
+
 A tick store for paper ECGs: a photographed 12-lead printout turned into a
 sample-level time series and loaded into a kdb+ table called `ecg`.
 
@@ -14,7 +16,7 @@ seconds and millivolts. Twelve leads and a lead II rhythm strip come out at
 |---|---|
 | `ecg.q` | schema, globals, versioned reference ranges, signal helpers |
 | `ecg_samples.csv` | the digitised samples: `lead,strip,t,mv,interp` |
-| `index.html` | the write-up: method, calibration, validation, limits |
+| `index.html` | the write-up: method, calibration, validation, limits (served at the link above) |
 
 ## Run
 
